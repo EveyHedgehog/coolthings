@@ -176,6 +176,7 @@
 
 ## Python 
 
+- [denvera/bt-proxy](https://github.com/denvera/bt-proxy) - ESPHome-compatible Bluetooth Proxy for Raspberry Pi
 - [BuddyChewChew/tubi-scraper](https://github.com/BuddyChewChew/tubi-scraper) - ☑️ TUBI web channels ( With EPG )
 - [netinvent/npbackup](https://github.com/netinvent/npbackup) - A secure and efficient file backup solution that fits both system administrators (CLI) and end users (GUI)
 - [virtuald/govee-ble-plugs](https://github.com/virtuald/govee-ble-plugs) - Control your Govee Smart Plugs via BLE directly from HomeAssistant
