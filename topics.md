@@ -388,6 +388,7 @@
 
 ## others 
 
+- [denvera/bt-proxy](https://github.com/denvera/bt-proxy) - ESPHome-compatible Bluetooth Proxy for Raspberry Pi
 - [jef/zap2xml](https://github.com/jef/zap2xml) - 📺 Automate TV guides to XMLTV
 - [BuddyChewChew/tubi-scraper](https://github.com/BuddyChewChew/tubi-scraper) - ☑️ TUBI web channels ( With EPG )
 - [frostu8/spingen](https://github.com/frostu8/spingen) - Speen
