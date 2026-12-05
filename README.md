@@ -119,6 +119,7 @@
 
 ## JavaScript 
 
+- [zupancicmarko/JellyHA](https://github.com/zupancicmarko/JellyHA) - Jellyfin Custom Integration for Home Assistant
 - [cecilbowen/pokemon-sandwich-simulator](https://github.com/cecilbowen/pokemon-sandwich-simulator) - Simulate making sandwiches for Pokemon Scarlet and Violet.
 - [jgraph/drawio](https://github.com/jgraph/drawio) - draw.io is a JavaScript, client-side editor for general diagramming.
 - [r12a/app-conversion](https://github.com/r12a/app-conversion) - Convert between escape formats.
